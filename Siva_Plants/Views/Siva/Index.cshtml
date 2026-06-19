@@ -1,0 +1,55 @@
+﻿@model Siva_Plants.Models.Plant
+
+<form asp-controller="Siva" asp-action="Index" method ="post">
+<div class="login-box">
+    <h1>Login Form</h1>
+
+        <input placeholder="Email/Username" asp-for="Email" type="text" required>
+    <br><br>
+
+    <input placeholder="Password" type="password" asp-for="Password" required>
+    <br>
+
+    <button>Sign in</button>
+</div>
+</form>
+
+<style>
+    .login-box {
+        margin: 120px auto; 
+        width: 400px;
+		height: 400px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 10px black;
+        text-align: center;
+        background: linear-gradient(lightcoral, rgb(126, 75, 75));
+    }
+
+        .login-box input {
+            width: 300px;
+            height: 45px;
+            margin: 10px 0;
+            box-shadow: -0px -4px 5px gray, inset 0px -4px 5px rgb(183, 180, 180), 0px 4px 10px gray;
+            font-size: 15px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        .login-box h1 {
+            margin: 20px;
+        }
+
+        .login-box button {
+            margin-top: 20px;
+            width: 300px;
+            height: 45px;
+            border-radius: 10px;
+            font-size: large;
+            border: none;
+            color: white;
+            background-color: blue;
+            box-shadow: 0px 4px 10px black;
+            cursor: pointer;
+        }
+</style>
